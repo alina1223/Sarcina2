@@ -1,0 +1,47 @@
+﻿@{
+    ViewData["Title"] = "Contact";
+}
+
+<h2 style="color: #c0392b;">Contactează-ne</h2>
+
+<p>Ne bucurăm să primim întrebările, sugestiile și comenzile tale!</p>
+
+<div style="background-color: #fcf3cf; padding: 15px; border-radius: 10px; margin-bottom: 20px;">
+    <h3 style="color: #d68910;">Telefon</h3>
+    <p><strong>060-605-658</strong></p>
+</div>
+
+<div style="background-color: #d6eaf8; padding: 15px; border-radius: 10px; margin-bottom: 20px;">
+    <h3 style="color: #2874a6;">Email</h3>
+    <p><strong>contact@restaurantullualina.com</strong></p>
+</div>
+
+<div style="background-color: #d5f5e3; padding: 15px; border-radius: 10px; margin-bottom: 20px;">
+    <h3 style="color: #239b56;">Adresă</h3>
+    <p>Strada Petricani 54, Starushka, Moldova</p>
+</div>
+
+<h3 style="color: #c0392b;">Program</h3>
+<ul style="list-style-type: circle; color: #6c3483;">
+    <li>Luni - Vineri: 09:00 - 22:00</li>
+    <li>Sâmbătă - Duminică: 10:00 - 23:00</li>
+</ul>
+
+<h3 style="color: #c0392b;">Trimite-ne un mesaj</h3>
+<form style="background-color: #f2f3f4; padding: 15px; border-radius: 10px;">
+    <div style="margin-bottom: 10px;">
+        <label for="nume">Nume:</label><br />
+        <input type="text" id="nume" name="nume" required style="width: 100%; padding: 5px;" />
+    </div>
+    <div style="margin-bottom: 10px;">
+        <label for="email">Email:</label><br />
+        <input type="email" id="email" name="email" required style="width: 100%; padding: 5px;" />
+    </div>
+    <div style="margin-bottom: 10px;">
+        <label for="mesaj">Mesaj:</label><br />
+        <textarea id="mesaj" name="mesaj" rows="5" required style="width: 100%; padding: 5px;"></textarea>
+    </div>
+    <div>
+        <button type="submit" style="background-color: #c0392b; color: white; padding: 10px 15px; border: none; border-radius: 5px;">Trimite</button>
+    </div>
+</form>
