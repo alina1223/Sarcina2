@@ -1,31 +1,109 @@
 html {
-  font-size: 14px;
+    font-size: 14px;
+    position: relative;
+    min-height: 100%;
 }
 
 @media (min-width: 768px) {
-  html {
-    font-size: 16px;
-  }
-}
-
-.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
-}
-
-html {
-  position: relative;
-  min-height: 100%;
+    html {
+        font-size: 16px;
+    }
 }
 
 body {
-  margin-bottom: 60px;
+    margin-bottom: 60px;
 }
 
-.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
-  color: var(--bs-secondary-color);
-  text-align: end;
+.btn:focus,
+.btn:active:focus,
+.btn-link.nav-link:focus,
+.form-control:focus,
+.form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
 }
 
-.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
-  text-align: start;
+
+.faq-item {
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
 }
+
+.faq-yellow {
+    background-color: #f9e79f;
+}
+
+.faq-blue {
+    background-color: #aed6f1;
+}
+
+.faq-green {
+    background-color: #d5f5e3;
+}
+
+.faq-red h3 {
+    color: #d35400;
+}
+
+.faq-blue h3 {
+    color: #2874a6;
+}
+
+.faq-green h3 {
+    color: #27ae60;
+}
+
+
+.contact-box {
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.contact-yellow {
+    background-color: #fcf3cf;
+}
+
+.contact-blue {
+    background-color: #d6eaf8;
+}
+
+.contact-green {
+    background-color: #d5f5e3;
+}
+
+.contact-title-red {
+    color: #c0392b;
+}
+
+.contact-title-orange {
+    color: #d68910;
+}
+
+.contact-title-blue {
+    color: #2874a6;
+}
+
+.contact-title-green {
+    color: #239b56;
+}
+
+form.contact-form {
+    background-color: #f2f3f4;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+    form.contact-form input,
+    form.contact-form textarea {
+        width: 100%;
+        padding: 5px;
+    }
+
+    form.contact-form button {
+        background-color: #c0392b;
+        color: white;
+        padding: 10px 15px;
+        border: none;
+        border-radius: 5px;
+    }
