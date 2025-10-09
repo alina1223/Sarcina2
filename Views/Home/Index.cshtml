@@ -1,8 +1,39 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "Bine ați venit!";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+
+<div class="welcome-banner text-center py-5" style="background: linear-gradient(90deg, #ff9a9e, #fad0c4); border-radius: 10px; margin-bottom: 30px;">
+    <h1 class="display-4">Restaurant "Alina's Food"</h1>
+    <p class="lead">Livrăm mâncare delicioasă direct la ușa ta! 🍕🍔🥗</p>
+    <a asp-controller="StaticPage" asp-action="Menu" class="btn btn-light btn-lg mt-3">Vezi Meniul</a>
+</div>
+
+>
+<div class="row mb-4">
+    <div class="col-md-4">
+        <div class="faq-item faq-red">
+            <h3>Livrare Rapidă</h3>
+            <p>Comandă și primește mâncarea preferată în mai puțin de 30 de minute!</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="faq-item faq-blue">
+            <h3>Ingrediente Proaspete</h3>
+            <p>Folosim doar ingrediente proaspete și de calitate.</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="faq-item faq-green">
+            <h3>Meniuri Variate</h3>
+            <p>Pizza, burgeri, salate, deserturi și multe altele!</p>
+        </div>
+    </div>
+</div>
+
+
+<div class="contact-box contact-yellow text-center" style="margin-top: 30px;">
+    <h2>Încearcă-ne acum!</h2>
+    <p>Adaugă mâncarea preferată în coș și primește comanda rapid la ușa ta.</p>
+    <a asp-controller="StaticPage" asp-action="Menu" class="btn btn-primary btn-lg">Comandă Acum</a>
 </div>
