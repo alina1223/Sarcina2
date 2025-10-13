@@ -1,10 +1,23 @@
+﻿using DotNetEnv;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using projectAsp.Models;
 using projectAsp.Services;
 
+Env.Load();
+
 var builder = WebApplication.CreateBuilder(args);
 
+
+builder.Configuration.AddEnvironmentVariables();
+// Verificare variabile de mediu
+Console.WriteLine("SMTP Server: " + builder.Configuration["EmailSettings:SmtpServer"]);
+Console.WriteLine("SMTP Port: " + builder.Configuration["EmailSettings:SmtpPort"]);
+Console.WriteLine("Sender Email: " + builder.Configuration["EmailSettings:SenderEmail"]);
+Console.WriteLine("Sender Password: " + builder.Configuration["EmailSettings:SenderPassword"]);
+
+
+builder.Services.AddControllersWithViews();
 
 
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
@@ -13,7 +26,7 @@ builder.Services.AddDbContext<ApplicationDbContext>(options =>
 
 builder.Services.AddIdentity<ApplicationUser, IdentityRole>(options =>
 {
-    options.SignIn.RequireConfirmedAccount = true; 
+    options.SignIn.RequireConfirmedAccount = true;
     options.Password.RequireDigit = false;
     options.Password.RequireUppercase = false;
     options.Password.RequireNonAlphanumeric = false;
@@ -23,12 +36,7 @@ builder.Services.AddIdentity<ApplicationUser, IdentityRole>(options =>
 
 
 builder.Services.AddScoped<IEmailSender, EmailSender>();
-
-
-builder.Services.AddControllersWithViews();
-
 var app = builder.Build();
-
 
 
 if (!app.Environment.IsDevelopment())
@@ -42,18 +50,12 @@ app.UseStaticFiles();
 
 app.UseRouting();
 
-
 app.UseAuthentication();
 app.UseAuthorization();
 
 
-
-app.MapStaticAssets(); 
-
 app.MapControllerRoute(
     name: "default",
-    pattern: "{controller=Home}/{action=Index}/{id?}")
-    .WithStaticAssets();
-
+    pattern: "{controller=Home}/{action=Index}/{id?}");
 
 app.Run();

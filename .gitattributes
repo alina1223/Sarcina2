@@ -3,3 +3,5 @@
 *.js text
 *.cs text
 *.cshtml text
+*.env text eol=lf
+*.cs text eol=crlf
